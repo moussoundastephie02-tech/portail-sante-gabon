@@ -450,13 +450,28 @@
  ],
  "urgences": [
   {
+   "service": "Camps Roux ",
+   "numero": "011 76 23 04",
+   "categorie": "National"
+  },
+  {
+   "service": "Gros Bouquet",
+   "numero": "011 73 13 45",
+   "categorie": "National"
+  },
+  {
+   "service": "Agasa",
+   "numero": "077 33 13 18",
+   "categorie": "National"
+  },
+  {
    "service": "Santé Mentale (CNSM)",
    "numero": "1324",
    "categorie": "National"
   },
   {
    "service": "SAMU",
-   "numero": "1300",
+   "numero": "011 76 08 73",
    "categorie": "National"
   },
   {
@@ -476,7 +491,7 @@
   },
   {
    "service": "Gendarmerie nationale",
-   "numero": "1730",
+   "numero": "1710",
    "categorie": "National"
   },
   {
