@@ -185,6 +185,28 @@
  ],
  "etab": [
   {
+   "nom": "Centre de Santé de Lalala",
+   "categorie": "Hôpital",
+   "ville": "Libreville",
+   "quartier": "Lalala",
+   "tel": "077 66 62 15",
+   "ambulance": "",
+   "garde": "Non",
+   "lat": "",
+   "lng": ""
+  },
+  {
+   "nom": "Centre de Santé de Glass",
+   "categorie": "Hôpital",
+   "ville": "Libreville",
+   "quartier": "Glass",
+   "tel": "011 77 28 85",
+   "ambulance": "",
+   "garde": "Non",
+   "lat": "",
+   "lng": ""
+  },
+  {
    "nom": "CHU de Libreville",
    "categorie": "Hôpital",
    "ville": "Libreville",
