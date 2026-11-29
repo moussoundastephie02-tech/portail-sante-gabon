@@ -428,6 +428,11 @@
  ],
  "urgences": [
   {
+   "service": "Santé Mentale (CNSM)",
+   "numero": "1324",
+   "categorie": "National"
+  },
+  {
    "service": "SAMU",
    "numero": "1300",
    "categorie": "National"
